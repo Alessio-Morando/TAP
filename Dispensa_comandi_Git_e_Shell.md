@@ -1239,21 +1239,3 @@ git blame -L 2,3 orari.txt
   `git stash apply` / `git stash pop` Apply riapplica senza rimuovere lo
                                       stash; pop prova a riapplicarlo e
                                       poi lo rimuove se riesce.
-  -----------------------------------------------------------------------
-
-------------------------------------------------------------------------
-
-## Consiglio per il laboratorio
-
-Prima di eseguire un comando che cambia la cronologia o elimina
-modifiche, controlla:
-
-``` bash
-pwd
-git status
-git branch --show-current
-git log --oneline -5
-```
-
-Così verifichi la cartella corrente, lo stato dei file, il branch attivo
-e gli ultimi commit.
